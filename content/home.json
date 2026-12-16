@@ -6,25 +6,35 @@
       "name": "William Dunn",
       "title": "Senior Service Designer"
     },
-    "links": ["Case Studies", "Skills", "CV"]
+    "links": [
+      "Case Studies",
+      "Skills",
+      "CV"
+    ]
   },
   "hero": {
     "greeting": "Hello! I'm Will, a senior service designer.",
-    "tagline": "Making sense of complexity through human-centred service design.",
+    "tagline": "I find out how a service really works, then help fix it.",
     "body": [
-      "I shape customer experiences and design services that work—for people and for business.",
-      "Over the past 5 years at AKQA, I've partnered with leading brands across banking, superannuation, retail, and government to solve complex problems through service design, CX strategy, and digital innovation.",
-      "I translate deep human insight into clear strategy, tangible experiences, and scalable service solutions that drive growth, loyalty, and real-world impact."
+      "Senior service designer in Sydney, specialising in research and customer experience.",
+      "I’ve worked on services in banking, super, tax, retail and fast food, agency-side at AKQA and in-house at the Australian Taxation Office.",
+      "I do my own research. I plan it, run the sessions and make sense of what people say, with hundreds of interviews so far."
     ],
     "ctas": [
-      { "label": "See my work", "style": "primary", "icon": "arrow-right" },
-      { "label": "View my CV", "style": "link" }
+      {
+        "label": "See my work",
+        "style": "primary",
+        "icon": "arrow-right"
+      },
+      {
+        "label": "View my CV",
+        "style": "link"
+      }
     ]
   },
   "contact": {
     "label": "Get in touch",
-    "email": null,
-    "emailNote": "Set this to your address (e.g. \"you@example.com\") and every 'Get in touch' link becomes a mailto. Until then they point at the CV page."
+    "email": "dunnw052@gmail.com"
   },
   "heroMedia": {
     "src": null,
@@ -40,7 +50,11 @@
     "DIGITAL TRANSFORMATION"
   ],
   "footer": {
-    "copyright": "© 2026 William Dunn. Senior Service Designer & CX Strategist.",
-    "links": ["Case Studies", "Skills", "CV"]
+    "copyright": "© 2026 William Dunn. Senior Service Designer.",
+    "links": [
+      "Case Studies",
+      "Skills",
+      "CV"
+    ]
   }
 }

@@ -3,901 +3,565 @@
   "route": "/CaseStudies",
   "listing": {
     "eyebrow": "PORTFOLIO",
-    "heading": "Case Studies",
-    "intro": "A selection of work spanning banking, government, retail, and superannuation — all grounded in human-centred design."
+    "heading": "Case studies",
+    "intro": "Five projects, told the same way: what I was asked, what I found, what I decided and what happened."
   },
-  "note": "Work sample images, illustrations, and embedded videos on each case study page were intentionally excluded from this content capture per user request. Only text/copy content is included below.",
   "items": [
     {
-      "slug": "major-australian-bank",
-      "title": "Helping Families Manage Cash Flow",
-      "subtitle": "Service/Product Design",
+      "slug": "drive-thru-menu",
+      "title": "What people really look at in a drive-thru",
+      "subtitle": "Research",
       "tags": [
-        "BANKING",
-        "SERVICE DESIGN",
-        "PRODUCT"
+        "QSR"
       ],
-      "overview": "The Major Australian Bank engaged AKQA to run a design sprint focused on the Chief Family Financial Officer (CFFO) segment — the household member who takes primary responsibility for managing family finances. The goal was to explore, prototype, and test solutions that could simplify family finance management, improve cashflow predictability, and enhance financial wellbeing.",
-      "backgroundChallenge": {
-        "intro": "CFFOs represent a large, influential customer base, yet no Australian bank was directly targeting their unique needs.",
-        "challenges": [
-          "Complex, fragmented family finance management across multiple accounts and providers.",
-          "Misaligned pay cycles and bill due dates creating cashflow stress.",
-          "Limited tools to plan for both unexpected expenses and family enjoyment goals.",
-          "Desire for control and visibility without replacing established personal systems."
-        ],
-        "goals": [
-          "Identify and validate concepts that simplify financial management for CFFOs.",
-          "Build a clear direction for a signature digital experience that differentiates the bank."
+      "outcome": "Interviews suggested people read the menu left to right. Watching them order from their cars showed they don’t.",
+      "summary": "A fast food chain wanted its drive-thru menus to be quicker to order from. Interviews gave us one answer. Watching people order from their cars gave us a better one.",
+      "facts": {
+        "Role": "Ran the research end to end",
+        "When": "2025",
+        "Methods": "Card sorting, in-car sessions, eye tracking",
+        "People": "10 in round one, 8 in round two"
+      },
+      "ask": [
+        "The client wanted a drive-thru menu that was simpler to choose from, faster to order from and better at encouraging people to trade up. It had already reworked its front-counter menus using research. The drive-thru was next."
+      ],
+      "part": {
+        "items": [
+          "Planned and ran both rounds: the interviews, the card sorting and the in-car sessions.",
+          "Took round two out to two real drive-thrus, with people wearing eye-tracking glasses as they ordered.",
+          "Wrote up the findings and recommendations."
         ]
       },
-      "role": {
-        "intro": "I led the service design and CX strategy stream within the sprint, ensuring concepts were grounded in customer insight and business feasibility.",
-        "responsibilities": [
+      "found": {
+        "headline": "People decide how much before they decide what",
+        "body": [
+          "In round one, ten people sorted and rebuilt the menu in interviews. They seemed to read it from left to right. In round two, eight people ordered from their cars, and their eyes went to the middle screen first, then sideways."
+        ],
+        "rows": [
           {
-            "title": "Research Synthesis",
-            "desc": "Reviewed existing insights and market research on CFFOs."
+            "title": "Size comes first",
+            "desc": "People asked themselves how hungry they were, then looked for a box or a combo. The menu made them pick burgers or chicken first."
           },
           {
-            "title": "Sprint Facilitation",
-            "desc": "Led ideation and decision-making activities across Understand → Ideate → Decide → Prototype → Test."
+            "title": "Photos do the navigating",
+            "desc": "People scanned for a picture of what they wanted. Headings and descriptions only got read after a photo caught their eye."
           },
           {
-            "title": "Concept Development",
-            "desc": "Defined four concept territories and refined them into testable prototypes."
+            "title": "The combo prompt was invisible",
+            "desc": "It was a small line of text on the far-left screen, away from where people were looking."
           },
           {
-            "title": "Testing Design",
-            "desc": "Designed, facilitated and analysed resonance testing results with CFFOs."
-          },
-          {
-            "title": "Concept Evolution",
-            "desc": "Guided the narrowing from four territories to a single refined concept."
+            "title": "Deal colours needed decoding",
+            "desc": "Some people didn’t notice the red and black prices. Others had to guess what they meant."
           }
         ]
       },
-      "process": [
-        {
-          "phase": "Phase 1 – Understand",
-          "desc": "Conducted qualitative research on CFFO behaviours, needs, and pain points with 10 participants. Identified four solution territories: Stronger Together (collaborative family savings), Sharing Responsibility (delegating financial tasks), Balancing Act (smoothing bill payments and cashflow), and Emotional Spending (reflecting on spending behaviours)."
-        },
-        {
-          "phase": "Phase 2 – Ideate & Decide",
-          "desc": "Facilitated ideation sessions to generate concept sketches. Prioritised concepts against CX principles and feasibility. Selected features to prototype for each territory."
-        },
-        {
-          "phase": "Phase 3 – Prototype & Test",
-          "desc": "Built low-fidelity prototypes for each concept. Conducted resonance testing with CFFOs. Key finding: One Pay (Balancing Act) was most desirable — consolidated all bills into a single monthly payment with visibility of leftover funds."
-        },
-        {
-          "phase": "Phase 4 – Refine",
-          "desc": "Evolved One Pay into Billio — a predictive cashflow management tool. Core features: consolidates all bills into one monthly payment, holds funds in advance in a bonus interest account, and shows leftover funds after bills for savings and enjoyment planning."
-        }
-      ],
-      "keyDeliverables": [
-        "Concept One-Pagers – 4 Territories",
-        "Customer Resonance Testing Insights",
-        "Concept Evolution & Refinement into Final Prototype",
-        "Billio Prototype"
-      ],
-      "impact": [
-        "Validated cashflow predictability as a top priority for CFFOs.",
-        "Positioned the bank to differentiate in the family finance space.",
-        "Created a clear, customer-backed direction for product development.",
-        "Delivered a detailed prototype with requirements for Billio ready for the bank's roadmap."
-      ],
-      "reflection": [
-        "CFFOs value tools that support existing systems, not replace them.",
-        "Predictability and visibility drive adoption more than novelty.",
-        "Emotional spending tools must be framed carefully to avoid perceptions of judgement."
-      ],
+      "decided": {
+        "headline": "Organise the menu by meal size, not by burger or chicken",
+        "body": [
+          "The findings pointed to changing the structure of the menu, not tidying the design. I recommended:"
+        ],
+        "rows": [
+          {
+            "title": "Group combos, boxes and feasts",
+            "desc": "So people can compare meals of the same size side by side."
+          },
+          {
+            "title": "Put what matters in the middle",
+            "desc": "The centre screen gets looked at first, so new items and promotions belong there."
+          },
+          {
+            "title": "Let people tweak a set meal",
+            "desc": "Building a meal from scratch felt like work in a queue. Swapping the chips or adding wings doesn’t."
+          },
+          {
+            "title": "Use one clear deal label",
+            "desc": "Instead of price colours that people have to work out."
+          }
+        ]
+      },
+      "happened": {
+        "body": [
+          "The boards went on to a live test in 15 restaurants, with customer surveys to follow. I don’t have the results of that test. Eight people is a small sample, which is why testing at scale was the right next step."
+        ],
+        "took": "Test where the decision actually happens. An interview and a drive-thru gave us different answers to the same question."
+      },
       "media": {
-        "cardImage": null,
-        "cardImageAlt": "Major Australian Bank — Service/Product Design",
-        "cardIllustration": "media/illustration-bank.svg",
         "hero": {
           "type": "image",
-          "src": "media/bank-work-billio-flow.png",
-          "ratio": "3030 / 862",
-          "alt": "Billio prototype flow across all six screens: setup, connecting bank accounts, spend analysis, the combined fixed monthly payment, funds held in advance, and the home loan offset",
-          "caption": "The Billio prototype, end to end — setup through to the home loan offset"
+          "src": "media/drive-thru-where-people-look.png",
+          "ratio": "2000 / 1000",
+          "alt": "Two simplified drive-thru menus, each with three screens. In the first, the menu is meant to be read down each column in turn. In the second, people look at the middle screen first and then scan sideways.",
+          "caption": "How the menu was designed to be read, and how people read it from the car. Redrawn and simplified to protect the client’s work."
         },
-        "workSamples": [
+        "decided": [
           {
             "type": "image",
-            "src": "media/bank-work-sprint-board.png",
-            "alt": "Design sprint board spanning Frame, Explore, Decide, Prototype and Validate & Document, with workshop photos, sketches and testing artefacts",
-            "caption": "The sprint board — framing through to validation and testing"
-          },
-          {
-            "type": "image",
-            "src": "media/bank-work-concept-time-capsule.png",
-            "alt": "Concept design: 'Time Capsule' — a locked family savings goal that grows through contributions and surprise rewards",
-            "caption": "Concept: Time Capsule — a locked family savings goal with surprise rewards"
-          },
-          {
-            "type": "image",
-            "src": "media/bank-work-concept-one-pay.png",
-            "alt": "Concept design: 'One Pay' — consolidating annual bills into one smoothed monthly payment",
-            "caption": "Concept: One Pay — bills consolidated into a single smoothed monthly payment"
-          },
-          {
-            "type": "image",
-            "src": "media/bank-work-concept-pulse-check.png",
-            "alt": "Concept design: 'Pulse Check' — tagging family spend by feeling and reviewing it together each month",
-            "caption": "Concept: Pulse Check — tagging spend by feeling, reviewed together monthly"
-          }
-        ]
-      }
-    },
-    {
-      "slug": "global-fast-food-chain",
-      "title": "Serving Up Simplicity",
-      "subtitle": "CX Digital Transformation",
-      "tags": [
-        "QSR",
-        "CX STRATEGY",
-        "DIGITAL TRANSFORMATION"
-      ],
-      "overview": "The client engaged us to define and deliver a customer experience vision and omni-channel strategy to guide transformation over the next three years. The goal was to create a single, distinctive, and consistent omni-channel experience that improves accuracy, speed, and customer satisfaction across all channels — while empowering team members and franchisees with the tools and processes to deliver it.",
-      "backgroundChallenge": {
-        "intro": "The client's customer experience was fragmented across channels (delivery, take-away, drive-thru, dine-in, click & collect), with siloed teams and limited tools to prioritise initiatives.",
-        "challenges": [
-          "Accuracy was the most underserved driver across the journey, impacting trust and repeat visits.",
-          "In-store take-away experiences were least satisfying, especially for light users and ESL customers.",
-          "Delivery processes lacked consistency, visibility, and spaces optimised for drivers.",
-          "Training was heavily theory-based, with high turnover and long time-to-competency.",
-          "Low adoption of omni/eComm channels among light users."
-        ],
-        "goals": [
-          "Develop a balanced, modular CX strategy that addresses underserved areas.",
-          "Empower team members and create a prioritised roadmap for channel-specific initiatives."
-        ]
-      },
-      "role": {
-        "intro": "Worked alongside a Senior Service Designer to deliver the CX vision and service design streams throughout all three project phases.",
-        "responsibilities": [
-          {
-            "title": "Research Synthesis",
-            "desc": "Synthesised quantitative and qualitative research from 550 participants across Australia."
-          },
-          {
-            "title": "Omni-Channel Principles",
-            "desc": "Defined omni-channel principles to improve accuracy, speed, and customer satisfaction."
-          },
-          {
-            "title": "Vision Co-Creation",
-            "desc": "Co-created the 'Be the King of Treats' vision."
-          },
-          {
-            "title": "Concept Design",
-            "desc": "Designed four flagship concepts addressing critical pain points."
-          },
-          {
-            "title": "Prioritisation Framework",
-            "desc": "Built a repeatable prioritisation framework aligning initiatives to customer value, business value, and effort."
-          },
-          {
-            "title": "Roadmapping",
-            "desc": "Sequenced initiatives into a three-year roadmap."
-          }
-        ]
-      },
-      "process": [
-        {
-          "phase": "Phase 1 – Learn",
-          "desc": "Mapped current state journeys for all channels. Conducted opportunity analysis using importance/satisfaction scoring. Applied KANO analysis to assess desirability of existing initiatives. Identified top underserved drivers: Order Accuracy, Taste, Order Confirmation & Speed."
-        },
-        {
-          "phase": "Phase 2 – Envision",
-          "desc": "Defined future state vision: 'Be the King of Treats' — an effortless, fast, and accurate treat. Developed four flagship concepts: Applied Learning, Step-by-Step, Delivery 2.0, and Pocket Order."
-        },
-        {
-          "phase": "Phase 3 – Plan",
-          "desc": "Built prioritisation framework scoring initiatives on Audience Value, Business Value, and Effort. Sequenced initiatives into a 3-year roadmap balancing foundational improvements with innovation."
-        }
-      ],
-      "keyDeliverables": [
-        "CX Vision Pack – Vision statement, principles, accuracy journey",
-        "Service Blueprints – Macro and channel-specific",
-        "Concept Designs – Applied Learning, Step-by-Step, Delivery 2.0, Pocket Order",
-        "Prioritisation Framework",
-        "3-Year Roadmap"
-      ],
-      "impact": [
-        "Unified CX vision adopted across Australia.",
-        "Clear prioritisation of initiatives based on customer value and feasibility.",
-        "Roadmap balancing foundational improvements with innovation.",
-        "Concepts addressing top underserved drivers ready for pilot and scale."
-      ],
-      "reflection": [
-        "Accuracy is the foundation for trust and repeat visits — it must be solved before layering on new tech.",
-        "Channel-specific strategies outperform one-size-fits-all approaches.",
-        "Internal team empowerment translates directly into better customer experiences.",
-        "Bridging offline and online with simple digital touchpoints increases adoption and efficiency."
-      ],
-      "media": {
-        "cardImage": null,
-        "cardImageAlt": "Global Fast Food Chain — CX Digital Transformation",
-        "cardIllustration": "media/illustration-qsr.svg",
-        "hero": {
-          "type": "image",
-          "src": "media/qsr-hero-all-journeys.png",
-          "ratio": "2400 / 1474",
-          "alt": "The 'All Journeys' service blueprint board, spanning Pre-Order, Order, Enjoy and Post Order across frontstage, backstage and programs of work",
-          "caption": "The service blueprint I created — the single source of truth behind the CX strategy transformation"
-        },
-        "workSamples": [
-          {
-            "type": "image",
-            "src": "media/qsr-work-current-state-map.png",
-            "ratio": "2629 / 2017",
-            "alt": "Current state map of the KFC omnichannel experience, showing friction points and customer and team member journeys across Pre-Order, Order, Enjoy and Post Order",
-            "caption": "The current state map — friction points across the omnichannel journey"
-          },
-          {
-            "type": "image",
-            "src": "media/qsr-work-roadmap.png",
-            "ratio": "2200 / 1237",
-            "alt": "3-year CX strategy roadmap showing Step-by-Step, Delivery 2.0, Applied Learning, Pocket Order, Drive-Thru 2.0 and Valued Customer initiatives sequenced across 2022 to 2024",
-            "caption": "The 3-year roadmap — initiatives sequenced across every workstream"
-          },
-          {
-            "type": "image",
-            "src": "media/qsr-work-applied-learning.png",
-            "ratio": "2200 / 1237",
-            "alt": "Applied Learning concept: real-world training scenarios for team members, shown as an illustrated kitchen with staff learning pathways on a phone and a performance dashboard on a tablet",
-            "caption": "Concept: Applied Learning — real-world training scenarios for team members"
-          },
-          {
-            "type": "image",
-            "src": "media/qsr-work-step-by-step.png",
-            "ratio": "2200 / 1237",
-            "alt": "Step-by-Step concept: a staged packing station with order tracking and packaging label screens",
-            "caption": "Concept: Step-by-Step — staged packing with order tracking and packaging labels"
-          },
-          {
-            "type": "image",
-            "src": "media/qsr-work-delivery-2-0.png",
-            "ratio": "2200 / 1237",
-            "alt": "Delivery 2.0 concept: a dedicated driver zone showing order-ready notifications and a delivery driver picking up an order",
-            "caption": "Concept: Delivery 2.0 — a dedicated driver zone for accurate, trusted handoffs"
-          },
-          {
-            "type": "image",
-            "src": "media/qsr-work-pocket-order.png",
-            "ratio": "2200 / 1237",
-            "alt": "Pocket Order concept: a customer scanning a QR code to order and track their meal on their own phone, with an accuracy check prompt",
-            "caption": "Concept: Pocket Order — in-store QR ordering and tracking on a customer's own phone"
+            "src": "media/drive-thru-menu-by-size.png",
+            "ratio": "2000 / 1000",
+            "alt": "Two simplified menu structures. Before: individual items, then burgers, then chicken, with combos, boxes and feasts repeated under both. After: combos, boxes and feasts each have their own screen.",
+            "caption": "The same meals, regrouped by the question people ask first. Redrawn and simplified."
           }
         ]
       }
     },
     {
       "slug": "major-australian-super-fund",
-      "title": "Designing For What's Next",
-      "subtitle": "Service Design",
+      "title": "Showing up before the decision",
+      "subtitle": "Service design",
       "tags": [
-        "SUPERANNUATION",
-        "SERVICE DESIGN",
-        "RETIREMENT"
+        "SUPERANNUATION"
       ],
-      "overview": "The Major Australian Super Fund engaged AKQA to reimagine the cessation journey for members approaching or experiencing retirement/resignation. The aim was to empower members to make confident, informed decisions while strengthening retention and lifetime value.",
-      "backgroundChallenge": {
-        "intro": "The existing cessation experience was fragmented and reactive, with members often receiving inconsistent communication and support.",
-        "challenges": [
-          "Drop-off in engagement after members ceased active employment.",
-          "Low awareness of available support and product options (e.g., Lump Sum Account, Retirement Income Stream).",
-          "Complexity and emotional weight of retirement decisions, often triggered by major life events.",
-          "Inconsistent employer support and fragmented communication channels."
-        ],
-        "goals": [
-          "Transform the cessation journey into a supportive, confidence-building experience.",
-          "Strengthen retention, improve decision-making, and position the fund as a trusted partner for life."
+      "outcome": "The fund wanted to keep members who were leaving. Life events were driving the decision, not money.",
+      "summary": "A super fund wanted to stop losing members when they resigned or retired. The interviews showed that life events drove the decision more than money did, and that the fund’s support dropped away just after it was made.",
+      "facts": {
+        "Role": "Senior strategist, leading research and co-design",
+        "When": "May to July 2025",
+        "Methods": "Interviews, journey mapping, co-design",
+        "People": "14 members in five groups"
+      },
+      "ask": [
+        "The fund asked how to keep members at the point they leave their employer. Many drifted away, and few knew what support or options they had."
+      ],
+      "part": {
+        "items": [
+          "Ran all 14 member interviews, grouping people by where they were in the decision, not by age or balance.",
+          "Facilitated a mapping workshop with the fund’s team to capture the member’s side and the fund’s own process together.",
+          "Led the co-design, then shaped the ideas into four concepts."
         ]
       },
-      "role": {
-        "intro": "I led the service design and CX strategy stream, ensuring the future-state experience was grounded in member insight and organisational capability.",
-        "responsibilities": [
+      "found": {
+        "headline": "The fund saw a transaction. Members were going through a life change.",
+        "body": [
+          "I pulled 13 themes out of the interviews. These mattered most:"
+        ],
+        "rows": [
           {
-            "title": "Member & Stakeholder Research",
-            "desc": "Designed and conducted interviews to uncover needs, pain points, and decision triggers."
+            "title": "Life events came first",
+            "desc": "Illness, caring for someone or a change in the family started the decision. Money came later."
           },
           {
-            "title": "Insight Synthesis",
-            "desc": "Translated research into opportunity areas and CX principles."
+            "title": "Retiring is about identity",
+            "desc": "For some people, leaving work meant losing a big part of who they were."
           },
           {
-            "title": "Co-Design Facilitation",
-            "desc": "Led ideation workshops to develop future-state concepts."
+            "title": "Control can beat returns",
+            "desc": "Feeling in control sometimes mattered more than the better financial option."
           },
           {
-            "title": "Experience Vision",
-            "desc": "Defined and prioritised experience solutions for implementation."
+            "title": "Support stopped too soon",
+            "desc": "Help dropped away once the decision was made, just when people felt least sure."
           },
           {
-            "title": "Artefact Delivery",
-            "desc": "Produced journey maps, service blueprint, opportunity frameworks, and concept one-pagers."
+            "title": "There was an early signal",
+            "desc": "Taking long service leave was a strong sign that a decision was coming."
           }
         ]
       },
-      "process": [
-        {
-          "phase": "Phase 1 – Diagnose",
-          "desc": "14 in-depth member interviews and 5 stakeholder interviews. Identified 13 key insights (e.g., 'Creating trust through human connection', 'The control premium'). Created current-state cessation journey map."
-        },
-        {
-          "phase": "Phase 2 – Envision",
-          "desc": "Facilitated co-design workshops. Developed 4 prioritised concepts: Engagement Strategy (life-event-based member contact), Self-Service Education (personalised learning platform), Repackaging LSA ('retirement launchpad'), and People Like Me (real member ambassadors)."
-        },
-        {
-          "phase": "Phase 3 – Plan & Create",
-          "desc": "Delivered detailed concept documentation including engagement plan templates, education platform content structure, LSA campaign messaging, and persona library for 'People Like Me'."
-        }
-      ],
-      "keyDeliverables": [
-        "Current-State Journey Map",
-        "Research Synthesis & Insight Themes",
-        "Opportunity Framework",
-        "4 Detailed Concepts",
-        "Future State Journey Map/Blueprint"
-      ],
-      "impact": [
-        "Created a clear, member-validated roadmap for improving the cessation experience.",
-        "Positioned the fund to retain more members post-cessation.",
-        "Introduced scalable frameworks for engagement, education, and product positioning.",
-        "Enabled internal teams to align around a unified member experience vision."
-      ],
-      "reflection": [
-        "Emotional and identity-based factors are as important as financial considerations.",
-        "Proactive engagement before key decision points is critical for retention.",
-        "Real member stories are powerful in building trust and relatability."
-      ],
+      "decided": {
+        "headline": "Design around the moments, not the exit form",
+        "body": [
+          "Keeping members had to start earlier and carry on for longer. The four concepts were:"
+        ],
+        "rows": [
+          {
+            "title": "Contact at the right moments",
+            "desc": "A plan built around life events, leaning on calls and face-to-face time because emails were getting lost."
+          },
+          {
+            "title": "Learning in small steps",
+            "desc": "A personal retirement timeline, so people only deal with what’s next."
+          },
+          {
+            "title": "A clearer lump sum account",
+            "desc": "Members called it a “holding account” and weren’t sure what it was for. This gave it a purpose and a next step."
+          },
+          {
+            "title": "People like me",
+            "desc": "Stories from real members, because people wanted to hear from someone in their position."
+          }
+        ]
+      },
+      "happened": {
+        "body": [
+          "The fund received the journey map and four concepts, each broken into a first and second phase. Testing them with members was the next step when the project finished."
+        ],
+        "took": "Emotion and identity mattered as much as money. Reaching someone before they decide is worth more than persuading them afterwards."
+      },
       "media": {
-        "cardImage": null,
-        "cardImageAlt": "Major Australian Super Fund — Service Design",
-        "cardIllustration": "media/illustration-super-fund.svg",
         "hero": {
           "type": "image",
           "src": "media/superfund-hero-service-blueprint.png",
           "ratio": "2928 / 1614",
           "alt": "Full member cessation journey service blueprint, mapping phases from working through resignation, employer notification and informed decision-making, alongside the fund's actions, communications and identified member insights and opportunities at each stage",
-          "caption": "The end-to-end cessation service blueprint — phases, actions and opportunities mapped together"
+          "caption": "What members go through and what the fund does, on one map. The gaps after the decision are where support dropped away."
         },
-        "workSamples": [
+        "found": [
+          {
+            "type": "image",
+            "src": "media/superfund-work-process.png",
+            "ratio": "2854 / 984",
+            "alt": "Research process across four stages: member segmentation, discussion guide design, one-on-one member interviews, and post-interview synthesis into recurring themes",
+            "caption": "Grouping people by stage meant hearing from members who were still deciding, not only those who had left."
+          }
+        ],
+        "decided": [
           {
             "type": "image",
             "src": "media/superfund-work-critical-moments.png",
             "ratio": "2834 / 1520",
             "alt": "Concept: a critical-moments map highlighting five key decision points in the cessation journey, each paired with a targeted response strategy",
-            "caption": "Concept: highlighting critical moments — five decision points, each paired with a response"
+            "caption": "Five moments where the right contact could change what happens next."
           },
           {
             "type": "image",
             "src": "media/superfund-work-engagement-map.png",
             "ratio": "2524 / 1564",
             "alt": "Detailed engagement mapping showing how each critical moment triggers specific outbound communications, educational content and one-on-one consultations across the pre-retirement, decision-making, transition and post-retirement phases",
-            "caption": "Engagement mapping — communications and support triggered at each critical moment"
+            "caption": "What each moment sets off: who gets in touch, how, and with what."
           },
           {
             "type": "image",
             "src": "media/superfund-work-concept.png",
             "ratio": "2996 / 1686",
             "alt": "Concept: a personalised retirement-readiness dashboard with an interactive timeline, progress tracking and bite-sized learning modules organised by retirement phase",
-            "caption": "Concept: a personalised retirement dashboard with a progress-tracked learning journey"
-          },
-          {
-            "type": "image",
-            "src": "media/superfund-work-process.png",
-            "ratio": "2854 / 984",
-            "alt": "Research process across four stages: member segmentation, discussion guide design, one-on-one member interviews, and post-interview synthesis into recurring themes",
-            "caption": "The research process — from segmentation through to synthesis"
-          }
-        ]
-      }
-    },
-    {
-      "slug": "major-luxury-retailer",
-      "title": "Creating A Digital Luxury Experience",
-      "subtitle": "CX Strategy & E-comm Experience Design",
-      "tags": [
-        "LUXURY RETAIL",
-        "E-COMMERCE",
-        "CX STRATEGY"
-      ],
-      "overview": "The client, an iconic Australian luxury fashion brand, engaged AKQA to redesign its website as part of a broader brand and digital transformation. The aim was to elevate the online experience to match their luxury positioning, improve conversion, and create a platform for richer storytelling and customer engagement.",
-      "backgroundChallenge": {
-        "intro": "The client's existing website was not meeting the expectations of modern luxury e-commerce customers.",
-        "challenges": [
-          "Outdated technology stack limiting scalability and performance.",
-          "Inconsistent brand storytelling and inability to fully express their heritage online.",
-          "Gaps in customer confidence when purchasing higher-value items online.",
-          "Lack of advanced personalisation and omnichannel integration."
-        ],
-        "goals": [
-          "Create a global digital flagship that inspires, builds confidence, and drives deeper engagement.",
-          "Increase online sales and average order value (AOV).",
-          "Establish a scalable foundation for ongoing optimisation."
-        ]
-      },
-      "role": {
-        "intro": "I led the service design and CX strategy stream, ensuring the redesign was grounded in customer insight and aligned with business and technical realities.",
-        "responsibilities": [
-          {
-            "title": "Customer & Stakeholder Research",
-            "desc": "Designed and conducted interviews to uncover needs, pain points, and opportunities."
-          },
-          {
-            "title": "Insight Synthesis",
-            "desc": "Translated research into strategic design principles and experience concepts."
-          },
-          {
-            "title": "Concept Development",
-            "desc": "Facilitated ideation and resonance testing with customers."
-          },
-          {
-            "title": "Experience Vision",
-            "desc": "Defined the future-state experience and prioritised initiatives for delivery."
-          },
-          {
-            "title": "Collaboration",
-            "desc": "Worked closely with design, technology, and business teams to align on execution."
-          }
-        ]
-      },
-      "process": [
-        {
-          "phase": "Phase 1 – Diagnose",
-          "desc": "7 customer interviews, 5 stakeholder interviews, competitive benchmarking. Identified 6 key customer insights (e.g., 'Customers need greater assurance when buying online'). Created opportunity maps across the customer lifecycle."
-        },
-        {
-          "phase": "Phase 2 – Envision",
-          "desc": "Developed 4 future-state concepts: Complete My Look (outfit inspiration and cross-sell), Shop Your Way (seamless online/offline integration), Filter for Me (personalised browsing filters), Smart Shop (AI-powered conversational commerce). Conducted resonance testing with 8 customers."
-        }
-      ],
-      "keyDeliverables": [
-        "Customer & Stakeholder Research Synthesis",
-        "Experience Principles & Vision",
-        "Concept Testing Results & Prioritisation",
-        "Future-State Journeys & Core Experience"
-      ],
-      "impact": [
-        "Established a clear, customer-validated roadmap for digital transformation.",
-        "Defined a future-state experience blending storytelling, inspiration, and effortless service.",
-        "Positioned to increase conversion, AOV, and brand advocacy through richer online experiences."
-      ],
-      "reflection": [
-        "Customer validation was critical in prioritising features with real impact.",
-        "Balancing inspiration and utility ensures both brand storytelling and conversion goals are met.",
-        "Early technology alignment avoids feasibility issues later in the design process."
-      ],
-      "media": {
-        "cardImage": null,
-        "cardImageAlt": "Major Luxury Retailer — CX Strategy & E-comm Experience Design",
-        "cardIllustration": "media/illustration-luxury-retail.svg",
-        "hero": {
-          "type": "image",
-          "src": "media/luxury-hero-complete-my-look-flow.png",
-          "ratio": "2400 / 1256",
-          "alt": "Four-screen flow of the Complete My Look concept: a customer asks the AI shopping assistant for a small bag to match an outfit, browses matching bag suggestions, confirms an item added to cart, and is offered complementary jewellery, accessories or jackets to complete the look",
-          "caption": "Complete My Look, end to end — from styling request to complementary suggestions"
-        },
-        "workSamples": [
-          {
-            "type": "image",
-            "src": "media/luxury-work-insight-nonlinear-shopping.png",
-            "ratio": "3028 / 1708",
-            "alt": "Customer insight: 'Create an experience that allows for nonlinear shopping' — customer quotes on the value of flexible returns and click-and-collect, alongside the reasoning for why it matters",
-            "caption": "Insight: designing for nonlinear shopping — flexible returns and click-and-collect"
-          },
-          {
-            "type": "image",
-            "src": "media/luxury-work-insight-go-to-brands.png",
-            "ratio": "3032 / 1710",
-            "alt": "Customer insight: 'Customers have a wardrobe of go-to brands' — customer quotes on how a small set of trusted brands earns a place in regular online shopping habits",
-            "caption": "Insight: customers keep a wardrobe of go-to brands they return to"
-          },
-          {
-            "type": "image",
-            "src": "media/luxury-work-concept-filter-for-me.png",
-            "ratio": "2548 / 1430",
-            "alt": "Concept: 'Filter for me' — personalised colour, style, occasion and price filters saved to a customer's profile, shown alongside a filtered bags category page",
-            "caption": "Concept: Filter for me — personalised filters saved to a customer's profile"
-          },
-          {
-            "type": "image",
-            "src": "media/luxury-work-concept-complete-my-look.png",
-            "ratio": "2546 / 1434",
-            "alt": "Concept testing: 'Complete my look' — a styled outfit shot paired with matching product suggestions customers can add to their look, including previously owned items",
-            "caption": "Concept testing: Complete my look — outfit-matched suggestions, including items already owned"
-          },
-          {
-            "type": "image",
-            "src": "media/luxury-work-concept-smart-shop.png",
-            "ratio": "3040 / 1712",
-            "alt": "Concept: 'Smart shop' — an AI shopping assistant that takes an uploaded photo and styling request, then asks clarifying questions to return tailored recommendations",
-            "caption": "Concept: Smart shop — an AI assistant that clarifies, then recommends"
-          }
-        ]
-      }
-    },
-    {
-      "slug": "federal-government-agency",
-      "title": "Making Tax Make Sense",
-      "subtitle": "CX Digital Transformation & Service Design",
-      "tags": [
-        "GOVERNMENT",
-        "DIGITAL TRANSFORMATION",
-        "SERVICE DESIGN"
-      ],
-      "overview": "The agency's Forms & Guides (F&G) experience was a critical customer touchpoint for meeting tax obligations — but it was fragmented, outdated, and not aligned with modern digital expectations. Over multiple design sprints, we reimagined the F&G experience, from discovery and opportunity framing through to validated, integrated concepts and a proof-of-concept for a future-state solution: My Tax Guide.",
-      "backgroundChallenge": {
-        "intro": "Disconnected guidance and submission processes for taxpayers, with over-reliance on PDFs not optimised for digital use.",
-        "challenges": [
-          "Disconnected guidance and submission processes (myIR vs. website).",
-          "Over-reliance on PDFs not optimised for digital use.",
-          "Customers unsure where to start, what obligations applied to them, or if they'd completed everything correctly.",
-          "High cost-to-serve due to customers seeking reassurance through multiple channels."
-        ],
-        "goals": [
-          "Map the current state and identify opportunities to improve the experience.",
-          "Design an integrated, accessible, and personalised digital experience for Forms & Guides.",
-          "Reduce customer effort, improve accuracy, and streamline internal governance."
-        ]
-      },
-      "role": {
-        "intro": "I led the service design and CX strategy stream across four sprints, ensuring the future-state vision and experience was grounded in customer insight, business needs, and technical feasibility.",
-        "responsibilities": [
-          {
-            "title": "Research Synthesis",
-            "desc": "Consolidated three prior research streams with new SME interviews."
-          },
-          {
-            "title": "Journey Mapping",
-            "desc": "Created current-state maps for Identify → Find → Review → Use stages."
-          },
-          {
-            "title": "Opportunity Framing",
-            "desc": "Defined opportunity areas aligned to CX principles."
-          },
-          {
-            "title": "Concept Development",
-            "desc": "Facilitated ideation workshops to create and refine concepts."
-          },
-          {
-            "title": "Concept Validation & Testing",
-            "desc": "Designed and ran customer and business concept testing."
-          },
-          {
-            "title": "Experience Vision",
-            "desc": "Integrated validated concepts into a unified 'My Tax Guide' experience."
-          },
-          {
-            "title": "POC Oversight",
-            "desc": "Oversaw proof-of-concept to test new experience with taxpayers."
-          }
-        ]
-      },
-      "process": [
-        {
-          "phase": "Sprint 1 – Discovery",
-          "desc": "Orientation workshop to align on objectives. Stakeholder interviews and SME workshops. Customer validation interview to confirm pain points. Consolidated research into a Current State Map."
-        },
-        {
-          "phase": "Sprint 2 – Future State Concepting",
-          "desc": "Defined CX principles: Instill Confidence, Provide Guidance, Tailor Information. Created concepts to address opportunity areas. Created future-state journey blueprint."
-        },
-        {
-          "phase": "Sprint 3 – Validation",
-          "desc": "Customer Validation with members to assess clarity, usability, and value. Business Validation workshops with SMEs. Technology Validation — proof-of-concept to test Guided Help framework and Light Login API integration."
-        },
-        {
-          "phase": "Sprint 4 – Integration & POC",
-          "desc": "Combined validated concepts into My Tax Guide — a personalised, end-to-end guidance and submission tool. Designed Identify → Find → Review → Use flow. Delivered prototype screens and POC."
-        }
-      ],
-      "keyDeliverables": [
-        "Current State Map",
-        "CX Principles & Opportunity Framework",
-        "Concept One-Pagers",
-        "Future-State Journey Blueprint",
-        "My Tax Guide Prototype & POC"
-      ],
-      "impact": [
-        "Created a validated, integrated solution ready for development.",
-        "Established a scalable, modular design approach aligned with the agency's tech capabilities.",
-        "Reduced customer effort and increased confidence in completing obligations.",
-        "Improved content governance and accessibility compliance."
-      ],
-      "reflection": [
-        "Integration of guidance and action is critical to customer comprehension and confidence.",
-        "Progressive disclosure and personalisation reduce overwhelm.",
-        "Early tech validation prevents feasibility issues later on.",
-        "Content governance is key to enabling personalisation at scale."
-      ],
-      "media": {
-        "cardImage": null,
-        "cardImageAlt": "Federal Government Agency — CX Digital Transformation & Service Design",
-        "cardIllustration": "media/illustration-government-tax.svg",
-        "hero": {
-          "type": "video",
-          "src": "https://www.youtube.com/embed/cMZ1YqLedU0",
-          "caption": "Prototype walkthrough"
-        },
-        "workSamples": [
-          {
-            "type": "image",
-            "src": "media/tax-work-opportunity-map.png",
-            "ratio": "2408 / 1644",
-            "alt": "Opportunity map across Identify, Find, Review and Use — customer challenges, touchpoints, goals and prioritised opportunities at each stage",
-            "caption": "Mapping challenges and opportunities across the Identify, Find, Review and Use journey"
-          },
-          {
-            "type": "image",
-            "src": "media/tax-work-future-experience-overview.png",
-            "ratio": "2422 / 1378",
-            "alt": "Future Experience Overview: how Field Guides, Contextual Guidance, Light Login and Expect It combine across the Identify, Find, Review and Use stages of the customer journey",
-            "caption": "Future Experience Overview — how the four concepts work together across the journey"
-          },
-          {
-            "type": "image",
-            "src": "media/tax-work-concept-field-guides.png",
-            "ratio": "2428 / 1380",
-            "alt": "Concept: Field Guides — search results, a guided field-guide flow with progress tracking, and principle alignment against Instill Confidence, Provide Guidance and Tailor Information",
-            "caption": "Concept: Field Guides — forms, guides and calculators unified into one flow"
-          }
-        ]
-      }
-    },
-    {
-      "slug": "major-australian-retailer",
-      "title": "Making Back To School Easier",
-      "subtitle": "Service Design",
-      "tags": [
-        "RETAIL",
-        "SERVICE DESIGN",
-        "BLUEPRINTING"
-      ],
-      "overview": "The client engaged AKQA to create an Education Experience Blueprint mapping the end-to-end journey for schools, parents and themselves. The goal was to identify friction points, surface opportunity areas, and prioritise initiatives that would improve efficiency, scalability, and customer satisfaction across both Business-as-Usual (BAU) and Back-to-School (BTS) contexts.",
-      "backgroundChallenge": {
-        "intro": "The client's Education Business includes B2B services for schools and B2C services for parents, with fragmented experiences between touchpoints.",
-        "challenges": [
-          "Fragmented experiences between school and parent touchpoints.",
-          "Heavy reliance on manual processes (lead generation, booklist handling, fulfilment).",
-          "Disconnected systems limiting scalability and cross-sell opportunities.",
-          "Inconsistent onboarding and support for school accounts."
-        ],
-        "goals": [
-          "Map the current state journeys for schools and parents.",
-          "Identify pain points and opportunity areas across the ecosystem.",
-          "Prioritise initiatives for delivery planning and MVP scoping."
-        ]
-      },
-      "role": {
-        "intro": "I led the strategy, design and facilitation of the blueprinting process, applying service design methods to ensure the output was both strategically valuable and immediately actionable.",
-        "responsibilities": [
-          {
-            "title": "Discovery Leadership",
-            "desc": "Designed and facilitated stakeholder workshops and SME interviews."
-          },
-          {
-            "title": "Research Synthesis",
-            "desc": "Merged existing research with new insights to form a unified evidence base."
-          },
-          {
-            "title": "Journey Mapping",
-            "desc": "Created the Education Experience Blueprint in Figma."
-          },
-          {
-            "title": "Opportunity Framing",
-            "desc": "Defined 25+ opportunity areas with strategic value and ease-of-implementation scoring."
-          },
-          {
-            "title": "Prioritisation Facilitation",
-            "desc": "Ran cross-functional sessions to align on Priority 1–4 initiatives."
-          },
-          {
-            "title": "Initiative Scoping",
-            "desc": "Partnered with the CX Design function to shape MVP scope and future roadmap."
-          }
-        ]
-      },
-      "process": [
-        {
-          "phase": "Phase 1 – Discovery",
-          "desc": "Orientation workshop, stakeholder interviews from sales, operations, fulfilment, and digital. Customer validation interviews with school business managers. Review and synthesis of existing research and operational documentation."
-        },
-        {
-          "phase": "Phase 2 – Envision",
-          "desc": "Mapped school journeys (BAU, BTS, booklist ordering, fulfilment) and parent journeys (SLS, BTS retail, fulfilment). Identified frontstage and backstage processes. Highlighted pain points and opportunity areas."
-        },
-        {
-          "phase": "Phase 3 – Opportunity Framing",
-          "desc": "Identified 25+ opportunity areas grouped into 9 thematic areas: lead generation, BAU optimisation, scalability of CES & SLS, delivery and click & collect, account preference centre, booklist self-service, digital unpacking support, account set-up & support, and unified school accounts."
-        },
-        {
-          "phase": "Phase 4 – Prioritisation",
-          "desc": "Scored each opportunity on Strategic Value and Ease of Implementation. Plotted on a prioritisation matrix to identify quick wins vs. strategic plays. Facilitated alignment between CX, sales, and operations on Priority 1–4 initiatives."
-        }
-      ],
-      "keyDeliverables": [
-        "Education Service Experience Blueprint",
-        "Opportunity Framework (25+ prioritised opportunities)",
-        "Prioritisation Matrix (strategic value vs. ease)",
-        "MVP Roadmap (sequenced initiatives)"
-      ],
-      "impact": [
-        "Created a single source of truth for the Education experience.",
-        "Aligned cross-functional teams on a clear, prioritised roadmap.",
-        "Identified both quick wins and strategic initiatives for long-term transformation.",
-        "Positioned the client to scale Education services into secondary schools and beyond."
-      ],
-      "reflection": [
-        "Blueprinting transforms siloed teams into a connected system, making hidden interdependencies visible.",
-        "Bringing B2B and B2C perspectives together reveals leverage points that neither side can see alone.",
-        "Leaders value these intersections because they expose scalable opportunities, making them powerful catalysts for senior buy-in."
-      ],
-      "media": {
-        "cardImage": null,
-        "cardImageAlt": "Major Australian Retailer — Service Design",
-        "cardIllustration": "media/illustration-back-to-school.svg",
-        "hero": {
-          "type": "image",
-          "src": "media/bts-hero-education-blueprint.png",
-          "ratio": "4481 / 1791",
-          "alt": "Education Service Experience Blueprint spanning Engagement, Quotation, Order, Fulfilment and Post Sale, mapped separately for the CES, Parent Pay and SLS journeys",
-          "caption": "The full Education Service Experience Blueprint — CES, Parent Pay and SLS journeys mapped end to end"
-        },
-        "workSamples": [
-          {
-            "type": "image",
-            "src": "media/bts-work-blueprint-workshop.png",
-            "ratio": "1024 / 629",
-            "alt": "The team mapping the Back to School service blueprint on a physical wall, working through the Engagement, Quotation, Review/Accept/Order, Checkout and Fulfilment stages",
-            "caption": "Blueprinting on the wall — mapping the journey stage by stage"
-          },
-          {
-            "type": "image",
-            "src": "media/bts-work-fulfilment-synthesis.png",
-            "ratio": "1024 / 589",
-            "alt": "Digitising the blueprint on a shared board, zoomed in on the Fulfilment and Post Sale stages — Scheduling, Picking & Packing, Delivery/C&C and Invoicing",
-            "caption": "Digitising the workshop output — Fulfilment and Post Sale detail"
-          },
-          {
-            "type": "image",
-            "src": "media/bts-work-school-pay-detail.png",
-            "ratio": "1024 / 574",
-            "alt": "School Pay blueprint detail across Engagement, Quotation, Review and acceptance, Credit application and Ordering and delivery, showing physical evidence, customer actions, front and back of stage interactions, support processes, and identified issues and opportunities",
-            "caption": "School Pay blueprint detail — actions, processes and opportunities by stage"
+            "caption": "The timeline concept shows one step at a time, not everything at once."
           }
         ]
       }
     },
     {
       "slug": "luxury-architecture-brand",
-      "title": "Designing For Global Growth",
-      "subtitle": "CX Strategy & Service Design",
+      "title": "The sales reps were the service",
+      "subtitle": "Research and service design",
       "tags": [
-        "ARCHITECTURE",
-        "LUXURY",
-        "JOURNEY MAPPING"
+        "ARCHITECTURE"
       ],
-      "overview": "The client wanted to create a Service Blueprint to visualise the end-to-end experience of their customers — from initial inspiration through to purchase, delivery, and post-purchase engagement. The aim was to identify key moments of truth, friction points, and opportunities to enhance the customer experience across both digital and in-store channels.",
-      "backgroundChallenge": {
-        "intro": "The client's customer experience was split across multiple touchpoints — showroom visits, online browsing, trade partner engagement, and logistics — with no single, unified view of the customer journey.",
-        "challenges": [
-          "Disconnected data, journeys and processes between online and offline experiences.",
-          "Limited visibility of how customers transition between inspiration, selection, and purchase.",
-          "Inconsistent post-purchase engagement."
-        ],
-        "goals": [
-          "Map the current state customer flow across all channels including internal staff processes.",
-          "Identify pain points and opportunity areas.",
-          "Create a Service Blueprint used as a central reference for aligning teams and guiding CX improvements."
+      "outcome": "The map I made is now used to train new staff and was used to plan a US expansion.",
+      "summary": "A premium architectural materials brand asked for a map of its sales funnel. The interviews showed a service held together by its sales reps, with gaps appearing when they handed over to someone else.",
+      "facts": {
+        "Role": "Research lead, end to end",
+        "When": "February to May 2024",
+        "Methods": "Interviews, service blueprinting, prioritisation",
+        "People": "15 customers and staff"
+      },
+      "ask": [
+        "The client’s existing map was out of date and hard to follow. It wanted one clear picture of the whole experience, for customers and for its own teams, that could guide where to invest."
+      ],
+      "part": {
+        "items": [
+          "Wrote the research plan and discussion guides, ran the interviews and did the synthesis.",
+          "Built the service blueprint across three types of customer and five internal teams.",
+          "Took the map and the opportunities to the leadership team."
         ]
       },
-      "role": {
-        "intro": "I led the strategy, design, research and facilitation of the mapping process, ensuring the Journey Map was grounded in both customer insight and operational reality.",
-        "responsibilities": [
+      "found": {
+        "headline": "Customers trusted a person, not a process",
+        "body": [
+          "An order could run for six months after it was placed. For most of that time, customers were relying on one relationship."
+        ],
+        "rows": [
           {
-            "title": "Discovery Leadership",
-            "desc": "Designed and facilitated stakeholder workshops across sales, marketing, logistics, and digital teams."
+            "title": "The rep was the relationship",
+            "desc": "Customers loved their sales rep. Many couldn’t name anyone else at the company."
           },
           {
-            "title": "Research Design & Facilitation",
-            "desc": "Conducted 15 in-depth customer interviews with architects, designers and installers."
+            "title": "Handovers were inconsistent",
+            "desc": "How sales introduced the customer service team varied by state, and sometimes it was missed."
           },
           {
-            "title": "Research Synthesis",
-            "desc": "Reviewed existing customer feedback, NPS data, and operational reports."
+            "title": "Teams had their own workarounds",
+            "desc": "People were solving the same problems separately, in different ways."
           },
           {
-            "title": "Journey Mapping",
-            "desc": "Created the Service Blueprint in Figma, integrating frontstage and backstage processes."
-          },
-          {
-            "title": "Opportunity Framing",
-            "desc": "Identified and documented 42 key opportunities across 12 distinct moments."
-          },
-          {
-            "title": "CEO/Executive Alignment",
-            "desc": "Presented the Journey Map & opportunity areas to leadership."
+            "title": "Simple answers took days",
+            "desc": "Checking a price or lead time could mean several emails with a rep."
           }
         ]
       },
-      "process": [
-        {
-          "phase": "Phase 1 – Discovery",
-          "desc": "Stakeholder interviews with showroom staff, trade account managers, and digital team members. Customer interviews with architects, designers, and installers. Review of customer feedback, NPS scores, and sales funnel data."
-        },
-        {
-          "phase": "Phase 2 – Service Blueprinting",
-          "desc": "Defined journey stages: Inspire → Explore → Select → Purchase → Fulfil → Enjoy. Mapped customer actions, touchpoints, and expectations at each stage for all three customer types. Documented backstage processes and dependencies of the 5 internal teams."
-        },
-        {
-          "phase": "Phase 3 – Opportunity Framing",
-          "desc": "Identified friction points and underserved moments. Synthesised and created 42 unique opportunities across 12 distinct moments within the Journey Map."
-        },
-        {
-          "phase": "Phase 4 – Prioritisation",
-          "desc": "Facilitated session with leadership to score opportunities by impact and effort. Created a priority matrix to identify quick wins vs. transformational and strategic plays."
-        }
-      ],
-      "keyDeliverables": [
-        "Service Blueprint (full journey view)",
-        "Opportunity Areas for CX Improvement (grouped by theme)",
-        "Prioritisation Matrix (impact vs. effort)",
-        "MVP Roadmap (sequenced initiatives)"
-      ],
-      "impact": [
-        "Created a single, visual reference for the service blueprint used for all strategic decision making and global market expansion (USA).",
-        "Aligned cross-functional teams on priority CX initiatives.",
-        "Provided a roadmap for improving both digital and in-store experiences."
-      ],
-      "reflection": [
-        "Cookie cutter approaches don't work — confidently modify and customise tools to serve each client's distinct situation.",
-        "A Service Blueprint can be a powerful alignment tool for leadership, especially when the company is experiencing rapid growth.",
-        "Embedding opportunities directly into the blueprint ensures it's actionable, not just descriptive."
-      ],
+      "decided": {
+        "headline": "Sort 42 opportunities into what to do first",
+        "body": [
+          "I grouped them by how much they would improve the experience and how much they would cost. Some that stood out:"
+        ],
+        "rows": [
+          {
+            "title": "Make the handover standard",
+            "desc": "The rep introduces the fulfilment contact every time and explains what happens next."
+          },
+          {
+            "title": "Put prices and lead times online",
+            "desc": "So designers can get a rough answer during a client meeting."
+          },
+          {
+            "title": "Show where a delivery is up to",
+            "desc": "So installers can plan without having to call."
+          }
+        ]
+      },
+      "happened": {
+        "body": [
+          "The blueprint replaced the old map and became the client’s shared reference. It has since been used to onboard new staff and to plan the company’s expansion in the US."
+        ],
+        "took": "Put the opportunities on the map itself. It gives people something to act on, not just something to look at."
+      },
       "media": {
-        "cardImage": null,
-        "cardImageAlt": "Luxury Architecture Brand — CX Strategy & Service Design",
-        "cardIllustration": "media/illustration-architecture.svg",
         "hero": {
           "type": "image",
           "src": "media/global-hero-customer-journey-blueprint.webp",
           "ratio": "2500 / 972",
           "alt": "End-to-end customer journey blueprint spanning Pre-engagement, Opportunity, Sales Order, Payment Received, Fulfilment and Re-engagement, with key moments, actions, pain points and system touchpoints mapped at each stage",
-          "caption": "The complete E2E service blueprint — from pre-engagement through to re-engagement"
+          "caption": "Six stages, customer actions on top and the teams behind them underneath. The handovers between teams are where things slipped."
         },
-        "workSamples": [
+        "found": [
           {
             "type": "image",
             "src": "media/global-work-blueprinting-workshop.webp",
             "ratio": "2500 / 1406",
             "alt": "The team working through the journey blueprint on a wall, arranging colour-coded sticky notes across each stage",
-            "caption": "Blueprinting on the wall with key stakeholders"
-          },
-          {
-            "type": "image",
-            "src": "media/global-work-remote-synthesis-call.webp",
-            "ratio": "2500 / 1409",
-            "alt": "The team reviewing the digitised customer funnel on a shared board during a remote workshop session",
-            "caption": "Interviewing customers & refining the service blueprint"
-          },
+            "caption": "Building the map with the people who run each stage."
+          }
+        ],
+        "decided": [
           {
             "type": "image",
             "src": "media/global-work-identified-opportunities.png",
             "ratio": "2910 / 1584",
             "alt": "Identified Opportunities plotted on a quadrant of optimisation versus transformation against indicative investment required, grouped into No Brainers, Game Changers, Housekeeping and Maintenance",
-            "caption": "Opportunities prioritised by impact and investment required"
+            "caption": "All 42 opportunities, sorted by impact and investment, so leaders could see the easy wins first."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "global-fast-food-chain",
+      "title": "Get the order right first",
+      "subtitle": "CX strategy and service design",
+      "tags": [
+        "QSR"
+      ],
+      "outcome": "Research with 550 customers turned a long list of projects into a three-year order of priority.",
+      "summary": "A fast food chain had more projects under way than it could deliver, and no shared way to choose between them. Research with 550 customers pointed to what needed fixing first: getting the order right.",
+      "facts": {
+        "Role": "Service design, alongside a senior service designer",
+        "When": "October to December 2021",
+        "Methods": "Survey, Kano study, interviews, observation",
+        "People": "550 customers, 12 staff and managers"
+      },
+      "ask": [
+        "The client wanted one experience across drive-thru, delivery, dine-in and takeaway. Each team had its own projects, and there was no agreed way to decide what mattered most."
+      ],
+      "part": {
+        "items": [
+          "Designed and analysed the 550-person customer survey and the Kano study.",
+          "Interviewed 12 staff and managers, and observed service in three restaurants.",
+          "Built the scoring framework, the three-year roadmap and the service blueprint."
+        ]
+      },
+      "found": {
+        "headline": "Accuracy was the biggest gap",
+        "body": [
+          "Order accuracy was the thing customers cared about that was being met least well. The causes were mostly behind the counter."
+        ],
+        "rows": [
+          {
+            "title": "Training didn’t match the job",
+            "desc": "It was mostly theory, staff turnover was high, and people took a long time to get up to speed."
+          },
+          {
+            "title": "In-store takeaway was weakest",
+            "desc": "It was hardest for occasional customers and people with English as a second language."
+          },
+          {
+            "title": "Drivers were an afterthought",
+            "desc": "They had little space to wait and couldn’t see how an order was going."
+          }
+        ]
+      },
+      "decided": {
+        "headline": "Fix the basics before adding new technology",
+        "body": [
+          "I scored every project the same way, on value to the customer, value to the business and effort. That set the order:"
+        ],
+        "rows": [
+          {
+            "title": "Year one",
+            "desc": "Accuracy basics, such as order confirmation screens and in-store order tracking."
+          },
+          {
+            "title": "Year two",
+            "desc": "Pilots for ordering by phone in store and a better delivery handover."
+          },
+          {
+            "title": "Year three",
+            "desc": "Newer technology, such as voice ordering in the drive-thru."
+          }
+        ]
+      },
+      "happened": {
+        "body": [
+          "The client finished with a blueprint, a scoring framework it could reuse and a three-year roadmap. I don’t know which of the projects went live."
+        ],
+        "took": "Customers only trust the new things once the basic thing works."
+      },
+      "media": {
+        "hero": {
+          "type": "image",
+          "src": "media/qsr-hero-all-journeys.png",
+          "ratio": "2400 / 1474",
+          "alt": "The 'All Journeys' service blueprint board, spanning Pre-Order, Order, Enjoy and Post Order across frontstage, backstage and programs of work",
+          "caption": "One blueprint for every channel: customers on top, then staff, drivers, projects and systems underneath."
+        },
+        "found": [
+          {
+            "type": "image",
+            "src": "media/qsr-work-current-state-map.png",
+            "ratio": "2629 / 2017",
+            "alt": "Current state map of the omnichannel experience, showing friction points and customer and team member journeys across Pre-Order, Order, Enjoy and Post Order",
+            "caption": "The current experience, with the friction points marked. They cluster around ordering and collecting."
+          }
+        ],
+        "decided": [
+          {
+            "type": "image",
+            "src": "media/qsr-work-roadmap.png",
+            "ratio": "2200 / 1237",
+            "alt": "3-year CX strategy roadmap showing Step-by-Step, Delivery 2.0, Applied Learning, Pocket Order, Drive-Thru 2.0 and Valued Customer initiatives sequenced across 2022 to 2024",
+            "caption": "The three-year roadmap, with the basics first."
+          },
+          {
+            "type": "image",
+            "src": "media/qsr-work-step-by-step.png",
+            "ratio": "2200 / 1237",
+            "alt": "Step-by-Step concept: a staged packing station with order tracking and packaging label screens",
+            "caption": "Packing in stages with prompts on screen, aimed at mistakes made in the kitchen."
+          },
+          {
+            "type": "image",
+            "src": "media/qsr-work-applied-learning.png",
+            "ratio": "2200 / 1237",
+            "alt": "Applied Learning concept: real-world training scenarios for team members, shown as an illustrated kitchen with staff learning pathways on a phone and a performance dashboard on a tablet",
+            "caption": "Training built around real situations, to replace theory."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "major-australian-bank",
+      "title": "Don’t replace what already works",
+      "subtitle": "Design sprint",
+      "tags": [
+        "BANKING"
+      ],
+      "outcome": "We tested four ideas with families. They already had a system, and wanted help with one part of it.",
+      "summary": "A bank wanted to win over the person who runs the family’s money. Testing four ideas showed they already had a system that worked for them, and didn’t want a new one.",
+      "facts": {
+        "Role": "Ran the customer testing",
+        "When": "December 2023 to January 2024",
+        "Methods": "Design sprint, concept testing",
+        "People": "10 people who manage family money"
+      },
+      "ask": [
+        "No Australian bank was designing for the person who manages the household’s money. The client wanted to find an idea worth building for them."
+      ],
+      "part": {
+        "items": [
+          "Wrote the discussion guide and ran the customer sessions.",
+          "Analysed what people said about four concepts, and helped narrow them down to one."
+        ]
+      },
+      "found": {
+        "headline": "The hard part was timing, not budgeting",
+        "body": [],
+        "rows": [
+          {
+            "title": "They had their own routines",
+            "desc": "People wanted something to support their system, not take it over."
+          },
+          {
+            "title": "Seeing family spending felt like judgement",
+            "desc": "Reviewing each other’s purchases came across as intrusive."
+          },
+          {
+            "title": "The stress was cash flow",
+            "desc": "Income and bills arrived at different times, and that caused the worry."
+          }
+        ]
+      },
+      "decided": {
+        "headline": "One predictable payment",
+        "body": [
+          "We moved away from ideas about sharing tasks and tagging spending, and took forward the one that dealt with timing."
+        ],
+        "rows": [
+          {
+            "title": "Bills become one monthly payment",
+            "desc": "The year’s bills are added up and spread out evenly."
+          },
+          {
+            "title": "Money is set aside early",
+            "desc": "So a big bill doesn’t land as a shock."
+          },
+          {
+            "title": "What’s left is clear",
+            "desc": "People can see what’s free to save or spend."
+          }
+        ]
+      },
+      "happened": {
+        "body": [
+          "The sprint finished with a refined prototype for the bank to take further. It was an early idea, tested with a small group, not a launched product."
+        ],
+        "took": "People change their habits slowly. Start with the part they find hardest and leave the rest alone."
+      },
+      "media": {
+        "hero": {
+          "type": "image",
+          "src": "media/bank-work-billio-flow.png",
+          "ratio": "3030 / 862",
+          "alt": "Billio prototype flow across all six screens: setup, connecting bank accounts, spend analysis, the combined fixed monthly payment, funds held in advance, and the home loan offset",
+          "caption": "The refined prototype: connect your accounts, see one monthly amount, and know what’s left."
+        },
+        "decided": [
+          {
+            "type": "image",
+            "src": "media/bank-work-concept-pulse-check.png",
+            "alt": "Concept design: 'Pulse Check' — tagging family spend by feeling and reviewing it together each month",
+            "caption": "Set aside: tagging spending by feeling. People found it intrusive."
+          },
+          {
+            "type": "image",
+            "src": "media/bank-work-concept-one-pay.png",
+            "alt": "Concept design: 'One Pay' — consolidating annual bills into one smoothed monthly payment",
+            "caption": "Taken forward: bills combined into one smooth payment."
           }
         ]
       }
     }
   ],
-  "mediaGuide": {
-    "howToAdd": "Put files in public/media/, then set the matching `src` below to its path relative to public/ (e.g. \"media/bank-01.jpg\"). Any slot left as null renders a styled placeholder instead.",
-    "videoNote": "For `type: \"video\"`, `src` can be an .mp4 in public/media/ or a YouTube/Vimeo embed URL. `poster` is an optional still image shown before playback."
+  "other": {
+    "heading": "Other work",
+    "items": [
+      {
+        "title": "Australian Taxation Office, in-house",
+        "meta": "Government · 2020 to 2021",
+        "desc": "Mapped customer and staff journeys, and the processes behind them, with policy, operations and technology teams."
+      },
+      {
+        "title": "National tax agency: forms and guides",
+        "meta": "Government · 2022 to 2023",
+        "desc": "Four design sprints that turned scattered PDFs into one personalised guide, taken as far as a proof of concept."
+      },
+      {
+        "title": "Australian retailer: education services",
+        "meta": "Retail",
+        "desc": "A service blueprint covering schools, parents and internal teams, with more than 25 opportunities prioritised."
+      },
+      {
+        "title": "Luxury fashion retailer: online store",
+        "meta": "Retail",
+        "desc": "Customer interviews and concept testing to shape a new online shopping experience."
+      }
+    ]
   }
 }

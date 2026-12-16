@@ -3,26 +3,27 @@
   "route": "/CV",
   "eyebrow": "CAREER",
   "name": "William Dunn",
-  "title": "Senior Service Designer & CX Strategist",
+  "title": "Senior Service Designer, specialising in research and CX",
   "location": "Sydney, Australia",
   "availability": "Available for new opportunities",
   "profile": {
     "label": "PROFILE",
-    "text": "Senior Service Designer & CX Strategist with 5+ years at AKQA shaping the future of customer experience, service design, and product innovation for high-profile brands across banking, superannuation, retail, and government. Expert at leading cross-functional teams through complex initiatives, translating deep customer insights into evidence-based strategies and service solutions that enhance experiences, strengthen loyalty, and drive measurable business growth."
+    "text": "Senior service designer with 7+ years’ experience across banking, superannuation, government and retail. I plan, run and make sense of my own research, map how services work for customers and staff, and turn what I find into clear priorities."
   },
   "experience": [
     {
-      "dateRange": "Sep 2021 — Present",
+      "dateRange": "Sep 2021 — 2026",
       "location": "Sydney, NSW, Australia",
       "title": "Senior Service Designer & CX Strategist",
       "company": "AKQA",
-      "description": "Leading end-to-end service design engagements for high-profile brands across banking, superannuation, retail, and government. Translating deep customer insights into evidence-based strategies and service solutions.",
+      "description": "Led research and service design for clients in banking, superannuation, government, retail and fast food.",
       "highlights": [
-        "Delivered transformational service design outcomes for a major Australian bank",
-        "Led 3-year CX digital transformation roadmap for a global fast food chain",
-        "Designed journey maps and service blueprints for a luxury outdoor architecture brand",
-        "Transformed the Forms & Guides experience for a federal government agency",
-        "Facilitated co-design workshops and design sprints across cross-functional client teams"
+        "Ran 14 member interviews and led co-design for a public-sector super fund",
+        "Ran in-car drive-thru research with eye tracking for a global fast food chain, ahead of a live test in 15 restaurants",
+        "Built a three-year CX roadmap for the same chain, based on a 550-person survey and 12 staff interviews",
+        "Created a service blueprint for an architectural materials brand, now used to train staff and used to plan its US expansion",
+        "Ran customer testing in a design sprint for a major Australian bank",
+        "Worked across four design sprints to rethink forms and guides for a national tax agency"
       ]
     },
     {
@@ -71,13 +72,16 @@
     "Architecture"
   ],
   "cta": {
-    "label": "Download Full CV",
+    "label": "Download CV",
     "icon": "download",
-    "file": null,
-    "fileNote": "Drop a PDF into public/cv/ and set this to e.g. \"cv/william-dunn-cv.pdf\" to activate the button."
+    "file": "cv/william-dunn-cv.pdf"
   },
   "footer": {
     "copyright": "© 2026 William Dunn. Senior Service Designer & CX Strategist.",
-    "links": ["Case Studies", "Skills", "CV"]
+    "links": [
+      "Case Studies",
+      "Skills",
+      "CV"
+    ]
   }
 }

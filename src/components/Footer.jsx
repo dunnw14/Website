@@ -31,7 +31,7 @@ export default function Footer() {
 
       <div className="shell footer-base">
         <p>
-          © {new Date().getFullYear()} William Dunn. Senior Service Designer &amp; CX Strategist.
+          © {new Date().getFullYear()} William Dunn. Senior Service Designer.
         </p>
         <nav aria-label="Footer">
           {LINKS.map((link) => (

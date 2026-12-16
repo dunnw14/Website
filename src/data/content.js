@@ -16,6 +16,7 @@ export const cv = cvData;
 
 export const caseStudiesPage = caseStudiesData.listing;
 export const caseStudies = caseStudiesData.items;
+export const otherWork = caseStudiesData.other;
 
 export const getCaseStudy = (slug) => caseStudies.find((item) => item.slug === slug);
 
@@ -29,31 +30,28 @@ export function getNeighbours(slug) {
 }
 
 /**
- * What the home page shows for each project, in strip order.
- *  - image:  which of the project's existing artefacts appears in the
- *            catalogue strip. Service blueprints and journey maps come first;
- *            the bank project shows the Billio prototype flow.
- *  - scale:  the artefact's height relative to the tallest one, so very wide
- *            maps don't take over the strip.
- *  - impact: which line of the case study's own impact list is quoted as the
- *            one-line outcome (copy is never rewritten, only selected).
+ * How each project appears in the home page's catalogue strip.
+ *  - image: which of the project's artefacts is shown.
+ *  - scale: the artefact's height relative to the tallest one, so very wide
+ *           maps don't take over the strip.
  */
 const HOME_FEATURE = {
-  "global-fast-food-chain": { image: "media/qsr-hero-all-journeys.png", scale: 1, impact: 0 },
-  "major-australian-bank": { image: "media/bank-work-billio-flow.png", scale: 0.52, impact: 3 },
-  "major-australian-super-fund": { image: "media/superfund-hero-service-blueprint.png", scale: 0.86, impact: 0 },
-  "major-australian-retailer": { image: "media/bts-hero-education-blueprint.png", scale: 0.6, impact: 0 },
-  "federal-government-agency": { image: "media/tax-work-opportunity-map.png", scale: 0.8, impact: 0 },
-  "luxury-architecture-brand": { image: "media/global-hero-customer-journey-blueprint.webp", scale: 0.56, impact: 1 },
-  "major-luxury-retailer": { image: "media/luxury-hero-complete-my-look-flow.png", scale: 0.7, impact: 0 },
+  "drive-thru-menu": { image: "media/drive-thru-where-people-look.png", scale: 0.72 },
+  "global-fast-food-chain": { image: "media/qsr-hero-all-journeys.png", scale: 1 },
+  "major-australian-super-fund": { image: "media/superfund-hero-service-blueprint.png", scale: 0.86 },
+  "luxury-architecture-brand": { image: "media/global-hero-customer-journey-blueprint.webp", scale: 0.56 },
+  "major-australian-bank": { image: "media/bank-work-billio-flow.png", scale: 0.52 },
 };
 
-/** Every image a case study carries, hero first. */
-export const allMedia = (item) =>
-  [item.media?.hero, ...(item.media?.workSamples ?? [])].filter((m) => m?.src && m.type !== "video");
+/** Projects that used to have their own page; old links go to the listing. */
+const RETIRED = new Set(["major-luxury-retailer", "federal-government-agency", "major-australian-retailer"]);
+export const isRetired = (slug) => RETIRED.has(slug);
 
-/** The one-line outcome quoted on listings. */
-export const outcomeOf = (item) => item.impact[HOME_FEATURE[item.slug]?.impact ?? 0];
+/** Every image a case study carries, hero first. */
+export const allMedia = (item) => [item.media.hero, ...(item.media.found ?? []), ...(item.media.decided ?? [])];
+
+/** The one-line story quoted on listings. */
+export const outcomeOf = (item) => item.outcome;
 
 /** The artefact that represents a project on listings, with its own alt text. */
 export function featureImage(item) {

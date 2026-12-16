@@ -1,5 +1,5 @@
-import { Link, useParams } from "react-router-dom";
-import { getCaseStudy, getNeighbours, metaLine, sizeRatio } from "../data/content.js";
+import { Link, Navigate, useParams } from "react-router-dom";
+import { getCaseStudy, getNeighbours, isRetired, metaLine, sizeRatio } from "../data/content.js";
 import { Artefact } from "../components/Media.jsx";
 import Reveal from "../components/Reveal.jsx";
 import useTitle from "../components/useTitle.js";
@@ -15,138 +15,139 @@ function Section({ label, children }) {
   );
 }
 
+/** A beat that makes a point: the point as a headline, then the evidence. */
+function Point({ headline, body, rows }) {
+  return (
+    <>
+      <h3 className="cs-point">{headline}</h3>
+      {body.map((text) => (
+        <p className="lead measure cs-para" key={text}>
+          {text}
+        </p>
+      ))}
+      <dl className="cs-rows">
+        {rows.map((row) => (
+          <div key={row.title}>
+            <dt>{row.title}</dt>
+            <dd>{row.desc}</dd>
+          </div>
+        ))}
+      </dl>
+    </>
+  );
+}
+
+/** Artefacts that back up the beat directly above them. */
+function Evidence({ items }) {
+  if (!items?.length) return null;
+  return (
+    <section className="cs-band cs-samples" aria-label="Evidence">
+      <div className="shell">
+        <div className="cs-sample-grid">
+          {items.map((item) => {
+            // Very wide artefacts (journey maps, process strips) take the
+            // full width; squarer ones sit two-up.
+            const wide = sizeRatio(item) > 1.95 || items.length === 1;
+            return (
+              <Reveal key={item.src} className={wide ? "is-wide" : ""}>
+                <Artefact
+                  item={item}
+                  sizes={wide ? "(max-width: 1480px) 94vw, 1400px" : "(max-width: 820px) 94vw, 46vw"}
+                />
+              </Reveal>
+            );
+          })}
+        </div>
+      </div>
+    </section>
+  );
+}
+
 /**
- * One template for every case study, in a fixed order:
- * overview → challenge → my role → approach → key artefacts → outcome.
+ * One template for every case study, told in four beats:
+ * the ask → what I found → what I decided → what happened.
  */
 export default function CaseStudyDetail() {
   const { slug } = useParams();
   const item = getCaseStudy(slug);
   useTitle(item?.title ?? "Page not found");
 
+  if (isRetired(slug)) return <Navigate to="/case-studies" replace />;
   if (!item) return <NotFound />;
 
   const { previous, next } = getNeighbours(slug);
-  const { backgroundChallenge: bg, role } = item;
-  const hero = item.media?.hero;
-  const samples = (item.media?.workSamples ?? []).filter((m) => m?.src);
 
   return (
     <article className="cs">
       <div className="shell">
         <Link to="/case-studies" className="link grey cs-back">
-          <span aria-hidden="true">←</span> All Case Studies
+          <span aria-hidden="true">←</span> All case studies
         </Link>
 
         <header className="cs-head">
           <p className="eyebrow">{metaLine(item)}</p>
           <h1 className="display">{item.title}</h1>
-          <p className="lead cs-overview">{item.overview}</p>
-        </header>
-      </div>
-
-      {hero?.src ? (
-        <div className="cs-band">
-          <div className={hero.type === "video" ? "shell cs-band-video" : "shell"}>
-            <Artefact item={hero} sizes="(max-width: 1480px) 94vw, 1400px" eager />
-          </div>
-        </div>
-      ) : null}
-
-      <div className="shell cs-body">
-        <Section label="Background &amp; Challenge">
-          <p className="lead measure">{bg.intro}</p>
-          <div className="cs-two">
-            <div>
-              <h3>Challenges</h3>
-              <ul className="rule-list">
-                {bg.challenges.map((entry, i) => (
-                  <li key={i}>{entry}</li>
-                ))}
-              </ul>
-            </div>
-            <div>
-              <h3>Goals</h3>
-              <ul className="rule-list">
-                {bg.goals.map((entry, i) => (
-                  <li key={i}>{entry}</li>
-                ))}
-              </ul>
-            </div>
-          </div>
-        </Section>
-
-        <Section label="My Role &amp; Responsibilities">
-          <p className="lead measure">{role.intro}</p>
-          <dl className="cs-rows">
-            {role.responsibilities.map((entry, i) => (
-              <div key={i}>
-                <dt>{entry.title}</dt>
-                <dd>{entry.desc}</dd>
+          <p className="lead cs-overview">{item.summary}</p>
+          <dl className="cs-facts">
+            {Object.entries(item.facts).map(([name, value]) => (
+              <div key={name}>
+                <dt>{name}</dt>
+                <dd>{value}</dd>
               </div>
             ))}
           </dl>
+        </header>
+      </div>
+
+      <div className="cs-band">
+        <div className="shell">
+          <Artefact item={item.media.hero} sizes="(max-width: 1480px) 94vw, 1400px" eager />
+        </div>
+      </div>
+
+      <div className="shell cs-body">
+        <Section label="The ask">
+          {item.ask.map((text) => (
+            <p className="lead measure" key={text}>
+              {text}
+            </p>
+          ))}
         </Section>
 
-        <Section label="Process &amp; Approach">
-          <ol className="cs-rows">
-            {item.process.map((step, i) => (
-              <li key={i}>
-                <h3>{step.phase}</h3>
-                <p>{step.desc}</p>
-              </li>
+        <Section label="My part">
+          <ul className="rule-list measure">
+            {item.part.items.map((entry) => (
+              <li key={entry}>{entry}</li>
             ))}
-          </ol>
+          </ul>
+        </Section>
+
+        <Section label="What I found">
+          <Point {...item.found} />
         </Section>
       </div>
 
-      {samples.length ? (
-        <section className="cs-band cs-samples" aria-labelledby="cs-samples">
-          <div className="shell">
-            <h2 id="cs-samples">Work Samples</h2>
-            <div className="cs-sample-grid">
-              {samples.map((sample, i) => (
-                // Very wide artefacts (journey maps, process strips) take the
-                // full width; squarer ones sit two-up.
-                <Reveal key={i} className={sizeRatio(sample) > 2.1 ? "is-wide" : ""}>
-                  <Artefact
-                    item={sample}
-                    sizes={
-                      sizeRatio(sample) > 2.1
-                        ? "(max-width: 1480px) 94vw, 1400px"
-                        : "(max-width: 820px) 94vw, 46vw"
-                    }
-                  />
-                </Reveal>
-              ))}
-            </div>
-          </div>
-        </section>
-      ) : null}
+      <Evidence items={item.media.found} />
 
       <div className="shell cs-body">
-        <Section label="Key Deliverables">
-          <ul className="rule-list measure">
-            {item.keyDeliverables.map((entry, i) => (
-              <li key={i}>{entry}</li>
-            ))}
-          </ul>
+        <Section label="What I decided">
+          <Point {...item.decided} />
+        </Section>
+      </div>
+
+      <Evidence items={item.media.decided} />
+
+      <div className="shell cs-body">
+        <Section label="What happened">
+          {item.happened.body.map((text) => (
+            <p className="lead measure" key={text}>
+              {text}
+            </p>
+          ))}
         </Section>
 
-        <Section label="Impact &amp; Outcomes">
-          <ul className="cs-impact">
-            {item.impact.map((entry, i) => (
-              <li key={i}>{entry}</li>
-            ))}
-          </ul>
-        </Section>
-
-        <Section label="Reflection &amp; Learnings">
-          <ul className="rule-list measure">
-            {item.reflection.map((entry, i) => (
-              <li key={i}>{entry}</li>
-            ))}
-          </ul>
+        <Section label="What I took from it">
+          <p className="cs-point measure">{item.happened.took}</p>
         </Section>
 
         <nav className="cs-pager" aria-label="Case study navigation">

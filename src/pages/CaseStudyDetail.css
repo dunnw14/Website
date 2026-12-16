@@ -162,3 +162,48 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* Role, dates, methods and people, in one glance under the summary. */
+.cs-facts {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px clamp(20px, 3vw, 44px);
+  margin-top: clamp(32px, 4vw, 52px);
+}
+
+.cs-facts > div {
+  border-top: 1px solid var(--ink);
+  padding-top: 12px;
+}
+
+.cs-facts dt {
+  color: var(--green);
+  font-size: var(--t-small);
+}
+
+/* The point of a section, stated before its evidence. */
+.cs-point {
+  font-size: var(--t-title);
+  line-height: 1.22;
+  letter-spacing: -0.018em;
+  max-width: 30ch;
+}
+
+.cs-point.measure {
+  max-width: 40ch;
+}
+
+.cs-para {
+  margin-top: 18px;
+}
+
+.cs-point + .cs-rows,
+.cs-para + .cs-rows {
+  margin-top: 32px;
+}
+
+@media (max-width: 820px) {
+  .cs-facts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

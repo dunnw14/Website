@@ -1,6 +1,6 @@
 import { useEffect } from "react";
 
-const SITE = "William Dunn — Senior Service Designer & CX Strategist";
+const SITE = "William Dunn — Senior Service Designer";
 
 /** Sets the browser tab title for a page; the home page keeps the site title. */
 export default function useTitle(title) {

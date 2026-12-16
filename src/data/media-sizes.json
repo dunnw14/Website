@@ -77,6 +77,24 @@
       1024
     ]
   },
+  "media/drive-thru-menu-by-size.png": {
+    "w": 2000,
+    "h": 1000,
+    "widths": [
+      640,
+      1200,
+      2000
+    ]
+  },
+  "media/drive-thru-where-people-look.png": {
+    "w": 2000,
+    "h": 1000,
+    "widths": [
+      640,
+      1200,
+      2000
+    ]
+  },
   "media/global-hero-customer-journey-blueprint.webp": {
     "w": 2500,
     "h": 972,
