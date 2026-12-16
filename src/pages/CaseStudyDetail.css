@@ -207,3 +207,7 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+
+.cs .lead + .lead {
+  margin-top: 18px;
+}
