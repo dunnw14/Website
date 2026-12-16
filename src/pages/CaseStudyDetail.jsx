@@ -114,12 +114,16 @@ export default function CaseStudyDetail() {
           ))}
         </Section>
 
-        <Section label="My part">
-          <ul className="rule-list measure">
-            {item.part.items.map((entry) => (
-              <li key={entry}>{entry}</li>
+        <Section label="What I led">
+          <p className="lead measure">{item.part.intro}</p>
+          <dl className="cs-rows">
+            {item.part.rows.map((row) => (
+              <div key={row.title}>
+                <dt>{row.title}</dt>
+                <dd>{row.desc}</dd>
+              </div>
             ))}
-          </ul>
+          </dl>
         </Section>
 
         <Section label="What I found">

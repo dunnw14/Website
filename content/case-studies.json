@@ -17,7 +17,7 @@
       "outcome": "Interviews suggested people read the menu left to right. Watching them order from their cars showed they don’t.",
       "summary": "A fast food chain wanted its drive-thru menus to be quicker to order from. Interviews gave us one answer. Watching people order from their cars gave us a better one.",
       "facts": {
-        "Role": "Ran the research end to end",
+        "Role": "Research lead, end to end",
         "When": "2025",
         "Methods": "Card sorting, in-car sessions, eye tracking",
         "People": "10 in round one, 8 in round two"
@@ -26,10 +26,20 @@
         "The client wanted a drive-thru menu that was simpler to choose from, faster to order from and better at encouraging people to trade up. It had already reworked its front-counter menus using research. The drive-thru was next."
       ],
       "part": {
-        "items": [
-          "Planned and ran both rounds: the interviews, the card sorting and the in-car sessions.",
-          "Took round two out to two real drive-thrus, with people wearing eye-tracking glasses as they ordered.",
-          "Wrote up the findings and recommendations."
+        "intro": "I led the research from the first plan to the final recommendations.",
+        "rows": [
+          {
+            "title": "Set the approach",
+            "desc": "Designed a two-round study that started with interviews and moved into real drive-thrus, so the findings would hold up where people actually order."
+          },
+          {
+            "title": "Ran the sessions",
+            "desc": "Interviews and card sorting in round one, then in-car sessions with eye tracking at two restaurants."
+          },
+          {
+            "title": "Made the recommendation",
+            "desc": "Pushed the work past a visual refresh and recommended changing how the whole menu is structured."
+          }
         ]
       },
       "found": {
@@ -124,10 +134,20 @@
         "The fund asked how to keep members at the point they leave their employer. Many drifted away, and few knew what support or options they had."
       ],
       "part": {
-        "items": [
-          "Ran all 14 member interviews, grouping people by where they were in the decision, not by age or balance.",
-          "Facilitated a mapping workshop with the fund’s team to capture the member’s side and the fund’s own process together.",
-          "Led the co-design, then shaped the ideas into four concepts."
+        "intro": "I led the research and co-design, from framing the questions to the final concepts.",
+        "rows": [
+          {
+            "title": "Framed the research",
+            "desc": "Grouped members by where they were in the decision, not by age or balance, so we’d hear from people still making up their minds. Then I ran all 14 interviews."
+          },
+          {
+            "title": "Got the fund’s team involved",
+            "desc": "Facilitated a mapping workshop that put the member’s side and the fund’s own process on one map."
+          },
+          {
+            "title": "Led the co-design",
+            "desc": "Worked with the fund’s team to turn 13 themes into four prioritised concepts."
+          }
         ]
       },
       "found": {
@@ -240,7 +260,7 @@
       "outcome": "The map I made is now used to train new staff and was used to plan a US expansion.",
       "summary": "A premium architectural materials brand asked for a map of its sales funnel. The interviews showed a service held together by its sales reps, with gaps appearing when they handed over to someone else.",
       "facts": {
-        "Role": "Research lead, end to end",
+        "Role": "Project research and service design lead",
         "When": "February to May 2024",
         "Methods": "Interviews, service blueprinting, prioritisation",
         "People": "15 customers and staff"
@@ -249,10 +269,20 @@
         "The client’s existing map was out of date and hard to follow. It wanted one clear picture of the whole experience, for customers and for its own teams, that could guide where to invest."
       ],
       "part": {
-        "items": [
-          "Wrote the research plan and discussion guides, ran the interviews and did the synthesis.",
-          "Built the service blueprint across three types of customer and five internal teams.",
-          "Took the map and the opportunities to the leadership team."
+        "intro": "I led the research, the blueprint and the recommendations, end to end.",
+        "rows": [
+          {
+            "title": "Owned the research",
+            "desc": "Wrote the plan and discussion guides, ran the 15 interviews and did the synthesis."
+          },
+          {
+            "title": "Brought the teams together",
+            "desc": "Ran workshops across sales, marketing, logistics and digital, and built one map of how their work connects."
+          },
+          {
+            "title": "Advised the leadership team",
+            "desc": "Presented the map and 42 opportunities, sorted by impact and investment, to help them decide where to start."
+          }
         ]
       },
       "found": {
@@ -343,7 +373,7 @@
       "outcome": "Research with 550 customers turned a long list of projects into a three-year order of priority.",
       "summary": "A fast food chain had more projects under way than it could deliver, and no shared way to choose between them. Research with 550 customers pointed to what needed fixing first: getting the order right.",
       "facts": {
-        "Role": "Service design, alongside a senior service designer",
+        "Role": "Led the customer research, prioritisation and roadmap",
         "When": "October to December 2021",
         "Methods": "Survey, Kano study, interviews, observation",
         "People": "550 customers, 12 staff and managers"
@@ -352,10 +382,20 @@
         "The client wanted one experience across drive-thru, delivery, dine-in and takeaway. Each team had its own projects, and there was no agreed way to decide what mattered most."
       ],
       "part": {
-        "items": [
-          "Designed and analysed the 550-person customer survey and the Kano study.",
-          "Interviewed 12 staff and managers, and observed service in three restaurants.",
-          "Built the scoring framework, the three-year roadmap and the service blueprint."
+        "intro": "I worked alongside a senior service designer and led these parts of the project.",
+        "rows": [
+          {
+            "title": "Customer and staff research",
+            "desc": "Designed and analysed the 550-person survey and Kano study, interviewed 12 staff and managers, and observed service in three restaurants."
+          },
+          {
+            "title": "Prioritisation",
+            "desc": "Built the scoring framework that let every team’s projects be compared on the same terms."
+          },
+          {
+            "title": "Roadmap and blueprint",
+            "desc": "Set out three years of work in order, and created the blueprint that connects customers, staff and systems."
+          }
         ]
       },
       "found": {
@@ -456,7 +496,7 @@
       "outcome": "We tested four ideas with families. They already had a system, and wanted help with one part of it.",
       "summary": "A bank wanted to win over the person who runs the family’s money. Testing four ideas showed they already had a system that worked for them, and didn’t want a new one.",
       "facts": {
-        "Role": "Ran the customer testing",
+        "Role": "Led service design and customer testing",
         "When": "December 2023 to January 2024",
         "Methods": "Design sprint, concept testing",
         "People": "10 people who manage family money"
@@ -465,9 +505,20 @@
         "No Australian bank was designing for the person who manages the household’s money. The client wanted to find an idea worth building for them."
       ],
       "part": {
-        "items": [
-          "Wrote the discussion guide and ran the customer sessions.",
-          "Analysed what people said about four concepts, and helped narrow them down to one."
+        "intro": "I led the service design in the sprint and ran the customer testing myself.",
+        "rows": [
+          {
+            "title": "Led the ideas and decisions",
+            "desc": "Facilitated the sessions where the team shaped four concepts and chose what to prototype."
+          },
+          {
+            "title": "Ran the testing",
+            "desc": "Wrote the discussion guide, facilitated the sessions and analysed the results."
+          },
+          {
+            "title": "Narrowed it down",
+            "desc": "Guided the move from four concepts to one, based on what customers told us."
+          }
         ]
       },
       "found": {
@@ -545,22 +596,22 @@
       {
         "title": "Australian Taxation Office, in-house",
         "meta": "Government · 2020 to 2021",
-        "desc": "Mapped customer and staff journeys, and the processes behind them, with policy, operations and technology teams."
+        "desc": "Led service investigations with policy, operations and technology teams, mapping customer and staff journeys and the processes behind them."
       },
       {
         "title": "National tax agency: forms and guides",
         "meta": "Government · 2022 to 2023",
-        "desc": "Four design sprints that turned scattered PDFs into one personalised guide, taken as far as a proof of concept."
+        "desc": "Led service design across four sprints that turned scattered PDFs into one personalised guide, taken as far as a proof of concept."
       },
       {
         "title": "Australian retailer: education services",
         "meta": "Retail",
-        "desc": "A service blueprint covering schools, parents and internal teams, with more than 25 opportunities prioritised."
+        "desc": "Led the service blueprint covering schools, parents and internal teams, with more than 25 opportunities prioritised."
       },
       {
         "title": "Luxury fashion retailer: online store",
         "meta": "Retail",
-        "desc": "Customer interviews and concept testing to shape a new online shopping experience."
+        "desc": "Led customer interviews and concept testing to shape a new online shopping experience."
       }
     ]
   }

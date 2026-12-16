@@ -108,7 +108,7 @@ previous design is bookmarked on the `pre-redesign-v1` branch.
 
 - **Case study template** (portfolio v2, Dec 2026) tells every project in four
   beats: the ask, what I found, what I decided, what happened, plus a facts
-  line and "My part". Copy rules: first person, the finding before the
+  line and "What I led". Copy rules: first person, the finding before the
   process, plain words, captions say what an artefact proves, and unknown
   results are stated as unknown. Artefacts sit under the beat they support
   (`media.found`, `media.decided`) and open full size in a lightbox
