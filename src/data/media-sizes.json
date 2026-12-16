@@ -77,6 +77,15 @@
       1024
     ]
   },
+  "media/drive-thru-heatmap.jpg": {
+    "w": 1846,
+    "h": 1036,
+    "widths": [
+      640,
+      1200,
+      1846
+    ]
+  },
   "media/drive-thru-menu-by-size.png": {
     "w": 2000,
     "h": 1000,
@@ -86,9 +95,27 @@
       2000
     ]
   },
-  "media/drive-thru-where-people-look.png": {
-    "w": 2000,
-    "h": 1000,
+  "media/drive-thru-round-one-board.jpg": {
+    "w": 1750,
+    "h": 1121,
+    "widths": [
+      640,
+      1200,
+      1750
+    ]
+  },
+  "media/drive-thru-round-one-room.jpg": {
+    "w": 1515,
+    "h": 939,
+    "widths": [
+      640,
+      1200,
+      1515
+    ]
+  },
+  "media/drive-thru-round-two-lane.jpg": {
+    "w": 2400,
+    "h": 1562,
     "widths": [
       640,
       1200,

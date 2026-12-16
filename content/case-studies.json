@@ -101,10 +101,10 @@
       "media": {
         "hero": {
           "type": "image",
-          "src": "media/drive-thru-where-people-look.png",
-          "ratio": "2000 / 1000",
-          "alt": "Two simplified drive-thru menus, each with three screens. In the first, the menu is meant to be read down each column in turn. In the second, people look at the middle screen first and then scan sideways.",
-          "caption": "How the menu was designed to be read, and how people read it from the car. Redrawn and simplified to protect the client’s work."
+          "src": "media/drive-thru-heatmap.jpg",
+          "ratio": "1846 / 1036",
+          "alt": "Eye-tracking heatmap over a three-screen drive-thru menu. The hottest areas are on the middle screen, with one on the right. The left screen, which holds the combo prompt, is mostly cool.",
+          "caption": "Where people looked, combined across the in-car sessions. The middle screen draws the most attention. The combo prompt on the left barely registers."
         },
         "decided": [
           {
@@ -113,6 +113,29 @@
             "ratio": "2000 / 1000",
             "alt": "Two simplified menu structures. Before: individual items, then burgers, then chicken, with combos, boxes and feasts repeated under both. After: combos, boxes and feasts each have their own screen.",
             "caption": "The same meals, regrouped by the question people ask first. Redrawn and simplified."
+          }
+        ],
+        "found": [
+          {
+            "type": "image",
+            "src": "media/drive-thru-round-one-room.jpg",
+            "ratio": "1515 / 939",
+            "alt": "A meeting room with the drive-thru menu shown on a large wall screen, ready for an interview",
+            "caption": "Round one, in an interview room. Here, people seemed to read from left to right."
+          },
+          {
+            "type": "image",
+            "src": "media/drive-thru-round-one-board.jpg",
+            "ratio": "1750 / 1121",
+            "alt": "Printed menu sections stuck to a whiteboard in separate pieces",
+            "caption": "The menu was cut into pieces, so people could swap and rebuild the parts."
+          },
+          {
+            "type": "image",
+            "src": "media/drive-thru-round-two-lane.jpg",
+            "ratio": "2400 / 1562",
+            "alt": "A drive-thru lane with the menu boards and order point beside it",
+            "caption": "Round two moved to a real drive-thru, where the answer changed."
           }
         ]
       }

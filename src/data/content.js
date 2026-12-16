@@ -36,7 +36,7 @@ export function getNeighbours(slug) {
  *           maps don't take over the strip.
  */
 const HOME_FEATURE = {
-  "drive-thru-menu": { image: "media/drive-thru-where-people-look.png", scale: 0.72 },
+  "drive-thru-menu": { image: "media/drive-thru-heatmap.jpg", scale: 0.72 },
   "global-fast-food-chain": { image: "media/qsr-hero-all-journeys.png", scale: 1 },
   "major-australian-super-fund": { image: "media/superfund-hero-service-blueprint.png", scale: 0.86 },
   "luxury-architecture-brand": { image: "media/global-hero-customer-journey-blueprint.webp", scale: 0.56 },
